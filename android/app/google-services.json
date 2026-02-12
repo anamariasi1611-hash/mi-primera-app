@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125366634536",
+    "project_id": "mi-primera-app-cc6ee",
+    "storage_bucket": "mi-primera-app-cc6ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125366634536:android:0e323e9cbd2784ac0b4d1d",
+        "android_client_info": {
+          "package_name": "com.example.mi_primera_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIASNbaqOzEzZBIKDyMG_vIEgzx_kAD_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
